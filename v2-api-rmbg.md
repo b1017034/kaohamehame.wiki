@@ -1,6 +1,13 @@
 ## params
 
-img = <img binary>
+JSON
+
+```
+{
+  'buf': <binary>
+}
+
+```
 
 ## response
 
