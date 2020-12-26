@@ -13,8 +13,8 @@ img = <img binary>
         y center point
       ],
       [
-        width,
-        height
+        Long axis,
+        Short axis
       ],
       [
         radian
