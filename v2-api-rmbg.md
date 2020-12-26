@@ -6,23 +6,20 @@ img = <img binary>
 
 ```
 {
+"img":  "img binary",
  "ellipses": [
     {
-      "points" {
-        "x": center point,
-        "y": center point
+      "points": {
+        "x":  0.0,
+        "y":  0.0
       },
-      "axis" {
-        "Long_axis": 0.0,
-        "Short_axis": 0.0
+      "axis" :{
+        "long_axis": 0.0,
+        "short_axis": 0.0
       },
       "radian": 0.0
-    },
-    {
-      ...
     }
-  ],
-  img: "img binary"
+  ]
 }
 
 ```
