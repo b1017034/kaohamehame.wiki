@@ -7,22 +7,20 @@ img = <img binary>
 ```
 {
  "ellipses": [
-    [
-      [
-        x center point,
-        y center point
-      ],
-      [
-        Long axis,
-        Short axis
-      ],
-      [
-        radian
-      ]
-    ],
-    [
+    {
+      "points" {
+        "x": center point,
+        "y": center point
+      },
+      "axis" {
+        "Long_axis": 0.0,
+        "Short_axis": 0.0
+      },
+      "radian": 0.0
+    },
+    {
       ...
-    ]
+    }
   ],
   img: "img binary"
 }
